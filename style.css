@@ -1,0 +1,16 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+   
+}
+.bgColor{
+     background-color: oklab(86.831% 0.05978 -0.02342);
+}
+
+strong{
+    font-size: 25px;
+
+    
+}
